@@ -73,3 +73,7 @@ Identifying underperforming pizzas that may need further attention.
 Supporting better inventory planning and product-related business decisions.
 
 Overall Impact: The dashboard provides an interactive view of pizza sales performance and supports data-driven business decision-making.
+
+## 9. Screenshots
+i.
+ii.https://github.com/anuradha5555bh-cmyk/PIZZA-SALES-DASHBOARD/blob/main/BEST%20SELLER.png
